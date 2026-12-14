@@ -1,4 +1,4 @@
-# Hi there 👋 I'm Basudha Karkoushik
+# Hi there 👋 I'm B. Koushik
 
 **B.Tech CSE-DS Student at NMIMS Hyderabad** | Aspiring Software Developer & AI/ML Enthusiast
 
