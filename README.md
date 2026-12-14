@@ -26,8 +26,8 @@ Neighborhood delivery desk platform built with React, Vite, and Express. Combine
 ### 📋 [SmartQ](https://github.com/basuthkarkoushik/Smart-Q)
 Queue management system with Node.js + PostgreSQL backend and vanilla HTML/CSS/JS frontend. Includes booking, admin dashboard, staff management, and real-time queue tracking.
 
-### 🎯 [FLATYAARI](https://github.com/basuthkarkoushik/flatyaari)
-*Private project — TypeScript-based application*
+### 🎯 FLATYAARI
+*Private project — TypeScript-based application (no public repository)*
 
 ### 👥 Crowd Detection & Stampede Prediction
 *Project in progress — repository: [Stampede-Prediction-CCTV-](https://github.com/basuthkarkoushik/Stampede-Prediction-CCTV-)*
